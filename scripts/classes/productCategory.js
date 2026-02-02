@@ -1,5 +1,3 @@
-import { Product } from "./products.js";
-
 export class ProductCategory
 {
     constructor(name, products)
